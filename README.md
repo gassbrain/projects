@@ -1,4 +1,4 @@
-# Bandits
+# netflixurl
 Contains templates for GTD writting in tex and utilities for generating svg/png files and uploads templates to remarkable.
 
 ## Examples
